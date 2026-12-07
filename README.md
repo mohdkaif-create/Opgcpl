@@ -25,3 +25,4 @@ First login: `admin@opgcpl.in` / `Admin@12345` (set `ADMIN_EMAIL` / `ADMIN_PASSW
 - E-way bill / e-invoice screens prepare data; live GSP submission needs your GSP credentials (add-on).
 - Scheduled billing: call `POST /api/cron/billing` with header `x-cron-secret: $CRON_SECRET` (see docs/DEPLOYMENT_GUIDE.md).
 - Docs: see `docs/`.
+"# Opgcpl" 
